@@ -1,8 +1,8 @@
 WORDLE REACT CLONE — 3:30 SCREEN-RECORDING PLAN
 
 0:00–0:25  Introduce the project and show the empty six-row, five-tile board and the three-row virtual keyboard.
-0:25–0:55  Type CRATE with the physical keyboard. Backspace once, type E again, and explain the five-letter limit.
-0:55–1:30  Submit CRATE with Enter. Pause while the tile colors flip, then point out that the on-screen keys share the same color feedback.
+0:25–0:55  Type TRACE with the physical keyboard. Backspace once, type E again, and explain the five-letter limit.
+0:55–1:30  Submit TRACE with Enter. Pause while green, yellow, and gray tile colors flip, then point out that the on-screen keys share the same feedback.
 1:30–2:00  Use the virtual keyboard for a guess. Show that clicking letter keys and Enter follows the same game rules.
 2:00–2:25  Submit CRANE to demonstrate the win message. Choose Play again and confirm the board resets.
 2:25–3:05  Submit six incorrect five-letter guesses to demonstrate the loss modal and revealed solution.

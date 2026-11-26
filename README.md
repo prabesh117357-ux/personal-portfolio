@@ -26,3 +26,7 @@ Open the local address printed by Vite. Use a physical keyboard or the on-screen
 `src/App.jsx` owns the game state and physical keyboard listener. `src/game.js` contains scoring and key-status logic. Components in `src/components` render the board, rows, tiles, keyboard, and result modal. `src/styles.css` defines the visual states.
 
 The app uses a fixed demonstration answer instead of a dictionary or daily date service; this keeps the assignment reproducible.
+
+## Public repository
+
+https://github.com/prabesh117357-ux/personal-portfolio/tree/wordle-react-clone

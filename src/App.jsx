@@ -47,16 +47,16 @@ export default function App() {
   return <main className="app-shell">
     <header className="topbar">
       <div className="brand-mark" aria-hidden="true">W</div>
-      <div><p className="kicker">THE DAILY WORD GAME</p><h1>Wordle</h1></div>
-      <button className="help-button" onClick={() => notify('Guess the five-letter word in six tries.')}>?</button>
+      <h1>Wordle</h1>
+      <button className="help-button" onClick={() => notify('Guess the five-letter word in six tries.')}>How to play</button>
     </header>
-    <div className="game-meta"><span>NO. 026</span><span className="meta-dot"/><span>TAKE A BREATH, TAKE A GUESS</span></div>
+    <div className="game-meta">Guess the 5-letter word in 6 tries</div>
     <div className="game-area">
       <GameBoard pastGuesses={game.pastGuesses} currentGuess={game.currentGuess} results={game.results} currentRow={game.pastGuesses.length} />
       <div className="keyboard-wrap"><Keyboard statuses={keyStatuses} onKey={onKey} /></div>
-      <p className="hint">{toast || (game.status === 'IN_PROGRESS' ? 'A little word, a little wonder.' : 'Your next puzzle is waiting.')}</p>
+      <p className="hint" role="status">{toast || ''}</p>
     </div>
-    <footer><span>MADE FOR A MOMENT OF PAUSE</span><button onClick={reset}>NEW GAME ↗</button></footer>
+    <footer><button onClick={reset}>New game</button></footer>
     <Modal status={game.status} solution={SOLUTION} onReset={reset} />
   </main>;
 }
